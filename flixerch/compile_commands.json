@@ -1,0 +1,7 @@
+[
+    {
+        "directory": "C:/dev/pdp/flixerch",
+        "command": "gcc -Wall -Wextra -pedantic -D_DEBUG -IC:/dev/pdp/flixerch/deps/include -IC:/dev/pdp/dlib/include -Isrc src/graphics/*",
+        "file": "C:/dev/pdp/flixerch/src/main.cpp"
+    }
+]
