@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "Flixerch Debug",
+            "includePath": [
+                "C:/dev/pdp/flixerch/deps/include",
+                "C:/dev/pdp/dlib/include",
+                "C:/dev/pdp/flixerch/src"
+            ],
+            "defines": [
+                "-D_DEBUG"
+            ],
+            "intelliSenseMode": "windows-msvc-x64",
+            "cStandard": "c17",
+            "cppStandard": "c++17"
+        }
+    ],
+    "version": 4
+}
