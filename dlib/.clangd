@@ -1,0 +1,18 @@
+CompileFlags:
+  Add:
+    - -IC:/dev/pdp/dlib/include
+    - -Wall
+    - -Wextra
+    - -Werror
+    - -Wno-unused-function
+  Remove:
+    - -ggdb
+
+---
+If:
+  PathMatch: (src|deps/include)/.*\.[ch]$
+CompileFlags:
+  Add:
+    - -xc
+    - -std=c11
+    - -pedantic-errors
